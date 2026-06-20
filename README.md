@@ -1,1 +1,1 @@
-# Bengalore_House_Price_Predictor
+# bengaluru-house-price-predictor
